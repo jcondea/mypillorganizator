@@ -1,0 +1,7 @@
+{
+  "name": "My Pill Organizer",
+  "description": "Upload or take a photo of your medical prescription, and My Pill Organizer will convert it into a calendar file (.ics) that you can import into Google Calendar, Apple Calendar, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
